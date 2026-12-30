@@ -154,9 +154,9 @@ export default function Footer() {
               `}>
                 <ul className={`${common.flex} font-serif italic`}>
                   <li><Link href="mailto:austenezzell@gmail.com" className={`${common.hover} ${common.opacity}`}>Email</Link></li>
-                  <li><Link href="https://github.com/austenezzell" className={`${common.hover} ${common.opacity}`}>GitHub</Link></li>
-                  <li><Link href="https://www.are.na/austen-ezzell/" className={`${common.hover} ${common.opacity}`}>Are.na</Link></li>
-                  <li><Link href="https://www.linkedin.com/in/austenezzell/" className={`${common.hover} ${common.opacity}`}>LinkedIn</Link></li>
+                  <li><Link target="_blank" rel="noopener" href="https://github.com/austenezzell" className={`${common.hover} ${common.opacity}`}>GitHub</Link></li>
+                  <li><Link target="_blank" rel="noopener" href="https://www.are.na/austen-ezzell/" className={`${common.hover} ${common.opacity}`}>Are.na</Link></li>
+                  <li><Link target="_blank" rel="noopener" href="https://www.linkedin.com/in/austenezzell/" className={`${common.hover} ${common.opacity}`}>LinkedIn</Link></li>
                 </ul>
               </div>
             </div>

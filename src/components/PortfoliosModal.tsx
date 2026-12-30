@@ -115,7 +115,7 @@ export default function PortfoliosModal() {
             <p className='text-gray-300 mb-4'>Previous iterations of this site <br /> 
             (minus the ones lost)</p>
             {portfolios.map((portfolio) => (
-              <a
+              <a target="_blank" rel="noopener"
                 key={portfolio.year}
                 href={portfolio.link}
                 className="flex items-center opacity-65 hover:opacity-100 transition-opacity group"
